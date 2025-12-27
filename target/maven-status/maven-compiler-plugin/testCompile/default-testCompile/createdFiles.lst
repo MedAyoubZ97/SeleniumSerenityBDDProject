@@ -1,0 +1,5 @@
+com\example\steps\StepLoginPage.class
+com\example\steps\StepDashboardPage.class
+com\example\definitions\LoginPageDefinitions.class
+com\example\steps\StepForgetPasswordPage.class
+runner\RunWebSuitTest.class
