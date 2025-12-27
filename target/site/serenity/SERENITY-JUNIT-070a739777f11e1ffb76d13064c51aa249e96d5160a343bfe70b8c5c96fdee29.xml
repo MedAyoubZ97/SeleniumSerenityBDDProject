@@ -1,1 +1,0 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Login to HRM" skipped="0" tests="6" time="36.77" timestamp="2025-12-27 11:12:04"><testcase name="Login with valid credentials"/><testcase name="Login with invalid credentials"/><testcase name="Verify Forget Password Functionality"/></testsuite>
